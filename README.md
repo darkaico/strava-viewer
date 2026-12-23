@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Archived project**
+>
+> I built Strava Viewer to display activity data in a Flask app. I’m keeping it here as an example of how I handled OAuth, cached access tokens in Redis and fetched activities from Strava. The sequence diagram below walks through a request.
+>
+> This project is no longer maintained. Its dependencies may be outdated. Please don’t use it in production.
+
 # Strava Viewer
 
 App that fetches information from Strava and shows it in a simple Flask application.
